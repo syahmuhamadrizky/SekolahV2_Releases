@@ -1,3 +1,9 @@
+v2.14.23
+- Cetak Rekap Laporan Bulanan Ekstrakurikuler per Pelatih Lengkap dengan Daftar Nama & Presensi Siswa:
+  1. Filter Pelatih pada Rekap Bulanan: Menambahkan pilihan filter per Pelatih pada modal Pratinjau & Cetak Rekapitulasi Latihan Bulanan agar laporan bulanan dapat dicetak khusus per pelatih maupun semua pelatih.
+  2. Matriks Daftar Nama & Presensi Siswa per Kelas: Menambahkan opsi "Absensi Siswa" (aktif default) yang merangkum daftar nama siswa, NISN/NIPD, kehadiran per tanggal sesi latihan (H/S/I/A), serta total H/S/I/A per siswa dikelompokkan rapi per kelas baik pada pratinjau maupun hasil cetak PDF.
+  3. Blok Pengesahan Tanda Tangan Otomatis per Pelatih: Saat rekap bulanan difilter ke satu pelatih, lembar pengesahan otomatis menampilkan 2 kolom (Kepala Sekolah & Pelatih/Pembina lengkap dengan TTD dan KTA resmi jika ada).
+
 v2.14.22
 - Perbaikan Cetak Laporan Ekskul, Proteksi Hapus & Syarat Validasi Laporan Ekstrakurikuler:
   1. Perbaikan Cetak Laporan Sesi Ekskul (Anti-Tertimpa Rekap Bulanan): Memastikan state cetak satu sesi (printReportSession) dan rekap bulanan (printMonthlyRecapActive) saling menonaktifkan serta dibersihkan otomatis saat dialog print ditutup (afterprint) sehingga hasil cetak selalu sesuai dengan laporan sesi & nama pelatih yang dipilih.
