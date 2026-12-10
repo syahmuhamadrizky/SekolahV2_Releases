@@ -1,3 +1,9 @@
+v2.14.22
+- Perbaikan Cetak Laporan Ekskul, Proteksi Hapus & Syarat Validasi Laporan Ekstrakurikuler:
+  1. Perbaikan Cetak Laporan Sesi Ekskul (Anti-Tertimpa Rekap Bulanan): Memastikan state cetak satu sesi (printReportSession) dan rekap bulanan (printMonthlyRecapActive) saling menonaktifkan serta dibersihkan otomatis saat dialog print ditutup (afterprint) sehingga hasil cetak selalu sesuai dengan laporan sesi & nama pelatih yang dipilih.
+  2. Aturan Kunci Hapus Jadwal & Laporan Tervalidasi: Jadwal latihan tidak dapat dihapus apabila sesi latihan sudah dibuka dan sudah memiliki data absensi, serta seluruh jadwal dan laporan yang telah berstatus "Tervalidasi" terkunci dan tidak dapat dihapus.
+  3. Syarat Munculnya Validasi Laporan: Tombol validasi (satuan maupun massal) hanya muncul dan dapat diproses apabila sesi latihan sudah dibuka serta memiliki data absensi siswa dan minimal 1 foto dokumentasi.
+
 v2.14.21
 - Perbaikan Endpoint & Skema Database Validasi Laporan Ekstrakurikuler:
   1. Penambahan Endpoint Validasi Backend: Mengaktifkan endpoint PUT /api/absensi_ekskul/:id/validasi (Validasi 1-Klik) dan POST /api/absensi_ekskul/validasi_bulanan (Validasi Massal) untuk Administrator dan Kepala Sekolah sehingga tombol validasi laporan bekerja sukses 100% tanpa error "Gagal memvalidasi laporan kegiatan".
