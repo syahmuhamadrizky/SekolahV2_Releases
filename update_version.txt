@@ -1,3 +1,9 @@
+v2.14.25
+- Pengaturan Pegawai Default Penerima Berkas Insentif (Auto-Isi Pengajuan Baru):
+  1. Tabel & Endpoint Pengaturan Pegawai Default: Menambahkan auto-migrasi tabel berkas_insentif_default beserta endpoint GET/PUT /api/berkas-insentif/default-penerima dan auto-populate penerima pada POST /api/berkas-insentif.
+  2. Tombol "Pegawai Default" & "Jadikan Default" 1-Klik: Admin dapat mengatur daftar pegawai default langsung dari tombol "Pegawai Default" maupun menyalin daftar penerima dari periode yang sudah ada melalui tombol "Jadikan Default".
+  3. Otomatis Terpilih saat Tambah Insentif Baru: Modal Tambah Insentif Baru otomatis mencentang dan mengisi daftar pegawai sesuai pengaturan default yang tersimpan.
+
 v2.14.24
 - Perbaikan Alokasi Siswa ke Ruang Ujian & Cetak Laporan Kinerja Pegawai:
   1. Perbaikan Tambah Siswa ke Ruang Ujian (Anti-Duplikasi Anggota Rombel): Deduplikasi query peserta_didik & anggota_rombel per siswa berdasarkan semester terbaru serta perhitungan MAX(urutan_peserta) & MAX(nomor_meja) pada POST /api/ujian/ruang/:ruang_id/peserta sehingga penambahan siswa ke ruangan berjalan lancar tanpa error duplikasi.
