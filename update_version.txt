@@ -1,3 +1,9 @@
+v2.14.24
+- Perbaikan Alokasi Siswa ke Ruang Ujian & Cetak Laporan Kinerja Pegawai:
+  1. Perbaikan Tambah Siswa ke Ruang Ujian (Anti-Duplikasi Anggota Rombel): Deduplikasi query peserta_didik & anggota_rombel per siswa berdasarkan semester terbaru serta perhitungan MAX(urutan_peserta) & MAX(nomor_meja) pada POST /api/ujian/ruang/:ruang_id/peserta sehingga penambahan siswa ke ruangan berjalan lancar tanpa error duplikasi.
+  2. Tampilan Siswa Sudah Dapat Ruang & Filter Rombel Akurat: Menampilkan seluruh siswa secara default pada modal Tambah Siswa ke Ruang dengan penanda "Sudah di RUANG XX" (checkbox disabled & tidak dapat dipilih ulang), serta pencocokan filter rombel berdasarkan ID maupun nama kelas.
+  3. Perbaikan Cetak Laporan Kinerja Pegawai: Menambahkan isolasi @media print khusus (.print-laporan-kinerja-sheet) dengan pelepasan overflow/height agar cetak multi-halaman tampil bersih penuh A4 tanpa terpotong layout dashboard, serta merapikan gelar pegawai pada lembar tanda tangan.
+
 v2.14.23
 - Cetak Rekap Laporan Bulanan Ekstrakurikuler per Pelatih Lengkap dengan Daftar Nama & Presensi Siswa:
   1. Filter Pelatih pada Rekap Bulanan: Menambahkan pilihan filter per Pelatih pada modal Pratinjau & Cetak Rekapitulasi Latihan Bulanan agar laporan bulanan dapat dicetak khusus per pelatih maupun semua pelatih.
