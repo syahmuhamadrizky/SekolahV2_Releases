@@ -1,3 +1,8 @@
+v2.14.26
+- Penyempurnaan Ukuran Foto Dokumentasi pada Cetak Laporan Ekstrakurikuler:
+  1. Perbesaran Foto Dokumentasi Laporan Per Sesi & Rekap Bulanan: Mengubah grid foto dari 3 kolom kecil menjadi 2 kolom lebar (tinggi h-56 pada cetak & h-56/h-64 pada pratinjau) agar foto kegiatan tampil besar, jelas, dan proporsional di kertas A4.
+  2. Proteksi Anti-Terpotong Antar Halaman: Menambahkan break-inside-avoid pada tiap kartu foto agar foto tidak terpotong di tengah pergantian halaman saat dicetak ke PDF.
+
 v2.14.25
 - Pengaturan Pegawai Default Penerima Berkas Insentif (Auto-Isi Pengajuan Baru):
   1. Tabel & Endpoint Pengaturan Pegawai Default: Menambahkan auto-migrasi tabel berkas_insentif_default beserta endpoint GET/PUT /api/berkas-insentif/default-penerima dan auto-populate penerima pada POST /api/berkas-insentif.
