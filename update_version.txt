@@ -1,3 +1,9 @@
+v2.14.27
+- Sistem Kiosk Absensi QR / Barcode Siswa (Web Admin & Aplikasi Android Native Offline-First):
+  1. Backend & Auto-Migrasi Kiosk Absensi (100% Standar Dapodik): Menambahkan tabel kiosk_absen_config, kiosk_absen_log, dan kiosk_absen_accounts beserta endpoint login perangkat kiosk, pengaturan jam masuk/batas terlambat, toggle wajib absen pulang (ON/OFF), profil sekolah, cache daftar peserta_didik, serta sinkronisasi batch offline-first yang otomatis mengisi absensi_siswa tanpa mengganggu absen manual guru.
+  2. Panel Admin "Kiosk Absen QR Siswa" & Integrasi RBAC: Menambahkan menu dashboard Kiosk Absen QR Siswa (terdaftar di RolesSection.tsx) dengan 3 tab: Monitoring Scan Harian, Manajemen Akun Login Kiosk (CRUD perangkat/lokasi gerbang), serta Pengaturan Jam Masuk, Batas Terlambat, Wajib Absen Pulang, dan PIN Kiosk.
+  3. Aplikasi Android Native Kiosk Absensi Siswa (Offline-First): Mendukung login akun kiosk, scan kamera HP/tablet & barcode/QR scanner USB/Bluetooth (HID), penyimpanan lokal SQLite saat offline dengan auto/manual sync, riwayat absen (filter tanggal/bulan/status/kelas), dan halaman profil sekolah.
+
 v2.14.26
 - Penyempurnaan Ukuran Foto Dokumentasi pada Cetak Laporan Ekstrakurikuler:
   1. Perbesaran Foto Dokumentasi Laporan Per Sesi & Rekap Bulanan: Mengubah grid foto dari 3 kolom kecil menjadi 2 kolom lebar (tinggi h-56 pada cetak & h-56/h-64 pada pratinjau) agar foto kegiatan tampil besar, jelas, dan proporsional di kertas A4.
