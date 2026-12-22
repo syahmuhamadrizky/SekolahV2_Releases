@@ -1,3 +1,9 @@
+v2.14.30
+- Pemisahan Tab Pendidikan & Rekening (3 Rekening + Integrasi Insentif), Penyederhanaan Alur Edit Per-Tab Terkunci:
+  1. Pemisahan Tab Pendidikan & Tab Rekening & Pajak: Menghapus tab "Riwayat Dapodik" dan menempatkan setiap riwayat ke tab sesuai fungsinya — Riwayat Kepangkatan, Sertifikasi/NRG & Karir masuk ke Tab Kepegawaian; Riwayat Pendidikan Formal & Beasiswa masuk ke Tab Pendidikan; serta Tab Rekening & Pajak dipisah tersendiri.
+  2. 3 Rekening Terpisah & Integrasi Menu Berkas Insentif: Tab Rekening & Pajak kini memisahkan Rekening Sertifikasi (Dapodik: id_bank, rekening_bank, rekening_atas_nama), Rekening Gaji (bank_gaji, rekening_gaji, rekening_gaji_atas_nama), dan Rekening Insentif (bank_insentif, rekening_insentif, rekening_insentif_atas_nama) yang terhubung langsung ke menu Berkas Insentif, lengkap dengan auto-migrasi 6 kolom non-destruktif saat startup.
+  3. Alur Detail & Edit Per-Tab Terkunci (Focus Lock): Daftar Pegawai kini hanya menampilkan aksi Detail & Hapus. Seluruh tab Detail default terkunci (read-only) dengan tombol Edit khusus per tab; ketika satu tab sedang diedit, tab lain otomatis dikunci hingga pengguna menekan Simpan atau Batal.
+
 v2.14.29
 - Perbaikan Modal Edit Pegawai & Ubah Data Pasangan, Format Nama Pangkat ASN/PPPK & Pangkat Terakhir:
   1. Perbaikan Tombol Edit Data Pegawai & Ubah Data Pasangan dari Halaman Detail: Memindahkan modal Edit Data Pegawai (5 tab) & dialog konfirmasi keluar dari percabangan render Detail Pegawai serta memisahkan StaffDetailPanel menjadi komponen mandiri agar modal langsung terbuka (dan tab Detail tidak ter-reset) baik dari Tabel maupun dari Detail Pegawai.
