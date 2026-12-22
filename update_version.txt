@@ -1,3 +1,9 @@
+v2.14.28
+- Manajemen Data Pegawai & GTK Bertab (7 Tab Standar 100% Dapodik), Data Pasangan, Anak, NRG & Gaji Berkala (KGB):
+  1. Form Tambah/Edit (5 Tab) & Detail Pegawai (7 Tab) Standar Dapodik: Merapikan Manajemen Pegawai & GTK seperti Data Siswa meliputi tab Identitas & Biodata (termasuk No. KK & Agama), Kepegawaian (termasuk NRG dari rwy_sertifikasi, Karpeg, SK/TMT, Pangkat, Lembaga Pengangkat, Sumber Gaji), Kontak & Alamat, Keluarga (Pasangan & Anak), Pendidikan & Rekening, Gaji Berkala (KGB), dan Riwayat Dapodik.
+  2. Referensi ID 100% Dapodik & CRUD Data Anak + Gaji Berkala (KGB): Seluruh dropdown menggunakan tabel referensi resmi Dapodik (agama, status_kepegawaian, jenis_ptk, jabatan_ptk, status_keaktifan_pegawai, lembaga_pengangkat, pangkat_golongan, sumber_gaji, pekerjaan, jenjang_pendidikan, status_anak) dengan penyimpanan ID asli dan tampilan label nama, dilengkapi CRUD tabel anak dan riwayat_gaji_berkala (soft-delete) serta indikator otomatis estimasi KGB berikutnya (+2 tahun).
+  3. Auto-Migrasi Database Non-Destruktif: Menambahkan auto-migrasi aman saat startup untuk tabel status_anak, anak, riwayat_gaji_berkala, dan kolom Dapodik pada tabel ptk tanpa mengubah atau menghapus data yang sudah ada di hosting.
+
 v2.14.27
 - Sistem Kiosk Absensi QR / Barcode Siswa (Web Admin & Aplikasi Android Native Offline-First):
   1. Backend & Auto-Migrasi Kiosk Absensi (100% Standar Dapodik): Menambahkan tabel kiosk_absen_config, kiosk_absen_log, dan kiosk_absen_accounts beserta endpoint login perangkat kiosk, pengaturan jam masuk/batas terlambat, toggle wajib absen pulang (ON/OFF), profil sekolah, cache daftar peserta_didik, serta sinkronisasi batch offline-first yang otomatis mengisi absensi_siswa tanpa mengganggu absen manual guru.
