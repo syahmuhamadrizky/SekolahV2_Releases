@@ -1,3 +1,9 @@
+v2.14.32
+- Penyempurnaan Cetak PDF SKUMPTK (Kop Dinas, Margin Rapi & Auto-Deteksi Jabatan Kepala Sekolah):
+  1. Kop Surat Dinas Prioritas & Bebas Garis Ganda: Cetak PDF SKUMPTK memprioritaskan gambar Kop Dinas (kop_dinas_url) dari Pengaturan Web dengan resolusi URL lokal/Google Drive otomatis serta menghapus garis ganda berlebih di bawah gambar kop.
+  2. Margin Kiri/Kanan Proporsional: Menambahkan margin @page (14mm 18mm) serta padding halaman untuk Halaman 1 (Portrait) & Halaman 2 (Landscape) agar dokumen cetak tampil rapi dan tidak mepet tepi kertas.
+  3. Auto-Deteksi Kepala Sekolah & Jabatan: Pencocokan Kepala Sekolah aktif pada /api/skumptk/prefill/:ptkId sehingga Jabatan Kepala Sekolah dan format Kop Dinas otomatis terisi akurat.
+
 v2.14.31
 - Menu Baru SKUMPTK (Tunjangan Keluarga ASN PNS/PPPK), Kop Dinas & Konfigurasi Instansi, serta Perbaikan Pemetaan Rekening Gaji Dapodik:
   1. Menu Baru SKUMPTK (ASN PNS/PPPK) + Integrasi RBAC: Menambahkan menu SKUMPTK di Dashboard Admin & TeacherDashboard (terdaftar di RolesSection.tsx) dengan arsip SKUMPTK, filter pegawai PNS/PPPK, auto-fill penuh 17 poin + Data Pasangan + Data Anak dari Dapodik, kalkulasi otomatis jumlah tanggungan (jiwa) sesuai aturan ASN (pasangan non-ASN + anak ≤ 21 thn / ≤ 25 thn jika sekolah/kuliah, maks. 2 anak), serta cetak PDF 2 halaman (Hal. 1 Portrait + Hal. 2 Landscape) untuk format Kepala Sekolah (Kop Dinas & TTD Kadis) maupun Guru/Tendik.
