@@ -1,3 +1,9 @@
+v2.14.31
+- Menu Baru SKUMPTK (Tunjangan Keluarga ASN PNS/PPPK), Kop Dinas & Konfigurasi Instansi, serta Perbaikan Pemetaan Rekening Gaji Dapodik:
+  1. Menu Baru SKUMPTK (ASN PNS/PPPK) + Integrasi RBAC: Menambahkan menu SKUMPTK di Dashboard Admin & TeacherDashboard (terdaftar di RolesSection.tsx) dengan arsip SKUMPTK, filter pegawai PNS/PPPK, auto-fill penuh 17 poin + Data Pasangan + Data Anak dari Dapodik, kalkulasi otomatis jumlah tanggungan (jiwa) sesuai aturan ASN (pasangan non-ASN + anak ≤ 21 thn / ≤ 25 thn jika sekolah/kuliah, maks. 2 anak), serta cetak PDF 2 halaman (Hal. 1 Portrait + Hal. 2 Landscape) untuk format Kepala Sekolah (Kop Dinas & TTD Kadis) maupun Guru/Tendik.
+  2. Kop Surat Dinas & Konfigurasi Default SKUMPTK di Pengaturan Web: Menambahkan upload Kop Dinas (kop_dinas_url) dan konfigurasi instansi dinas/pejabat pengesah (skumptk_config) pada SettingsSection.tsx dengan auto-migrasi aman di initDb() untuk tabel skumptk serta kolom pengaturan_sekolah.
+  3. Perbaikan Pemetaan Rekening Gaji Dapodik vs Sertifikasi: Memetakan kolom asli Dapodik (id_bank, rekening_bank, rekening_atas_nama) sebagai Rekening Gaji (Dapodik), menambahkan kolom khusus Rekening Sertifikasi (bank_sertifikasi, rekening_sertifikasi, rekening_sertifikasi_atas_nama) dengan auto-migrasi aman, dan mempertahankan Rekening Insentif yang terhubung ke menu Berkas Insentif.
+
 v2.14.30
 - Pemisahan Tab Pendidikan & Rekening (3 Rekening + Integrasi Insentif), Penyederhanaan Alur Edit Per-Tab Terkunci:
   1. Pemisahan Tab Pendidikan & Tab Rekening & Pajak: Menghapus tab "Riwayat Dapodik" dan menempatkan setiap riwayat ke tab sesuai fungsinya — Riwayat Kepangkatan, Sertifikasi/NRG & Karir masuk ke Tab Kepegawaian; Riwayat Pendidikan Formal & Beasiswa masuk ke Tab Pendidikan; serta Tab Rekening & Pajak dipisah tersendiri.
