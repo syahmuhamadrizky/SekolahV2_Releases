@@ -1,3 +1,10 @@
+v2.14.29
+- Perbaikan Modal Edit Pegawai & Ubah Data Pasangan, Format Nama Pangkat ASN/PPPK & Pangkat Terakhir:
+  1. Perbaikan Tombol Edit Data Pegawai & Ubah Data Pasangan dari Halaman Detail: Memindahkan modal Edit Data Pegawai (5 tab) & dialog konfirmasi keluar dari percabangan render Detail Pegawai serta memisahkan StaffDetailPanel menjadi komponen mandiri agar modal langsung terbuka (dan tab Detail tidak ter-reset) baik dari Tabel maupun dari Detail Pegawai.
+  2. Format Nama Pangkat Resmi ASN/BKN (Anti-Dobel "III/d (III/d)"): Menambahkan pemetaan nama pangkat resmi PNS (Juru Muda s.d. Pembina Utama) dan PPPK (Golongan I–XVII) sehingga tampilan pangkat/golongan pada Tabel Pegawai, Tab Kepegawaian, Riwayat Gaji Berkala (KGB), Riwayat Kepangkatan, dan dropdown tampil rapi (contoh: "Penata Tingkat I (III/d)" / "Golongan IX (PPPK)") dengan tetap menyimpan ID asli Dapodik.
+  3. Prioritas Pangkat / Golongan Terakhir dari Riwayat Kepangkatan: Mengutamakan pangkat terakhir dari rwy_kepangkatan terbaru (ORDER BY tmt_pangkat DESC) lengkap dengan No. SK Pangkat Terakhir, TMT Pangkat Terakhir, dan Masa Kerja Golongan, serta memisahkan tampilan Pangkat Awal (SK Pertama) di Tab Kepegawaian.
+  4. Sanitasi Tanggal Aman pada Simpan Pegawai: Menambahkan cleanDate() pada POST/PUT /api/pegawai agar kolom DATE (tanggal_lahir, tmt_kerja) tidak error pada input kosong/timestamp.
+
 v2.14.28
 - Manajemen Data Pegawai & GTK Bertab (7 Tab Standar 100% Dapodik), Data Pasangan, Anak, NRG & Gaji Berkala (KGB):
   1. Form Tambah/Edit (5 Tab) & Detail Pegawai (7 Tab) Standar Dapodik: Merapikan Manajemen Pegawai & GTK seperti Data Siswa meliputi tab Identitas & Biodata (termasuk No. KK & Agama), Kepegawaian (termasuk NRG dari rwy_sertifikasi, Karpeg, SK/TMT, Pangkat, Lembaga Pengangkat, Sumber Gaji), Kontak & Alamat, Keluarga (Pasangan & Anak), Pendidikan & Rekening, Gaji Berkala (KGB), dan Riwayat Dapodik.
