@@ -1,3 +1,8 @@
+v2.14.37
+- Konfigurasi Metode Periode Pencairan (Semester / Tahap) & Opsi Virtual Account (VA) per Jenis Bantuan:
+  1. Pengaturan per Jenis Bantuan (`jenis_bantuan`: `metode_periode` & `pakai_virtual` dengan auto-migrasi aman): Menambahkan pilihan default **Metode Periode Pencairan** (`Semester (Ganjil / Genap)` atau `Tahap (Ketik Manual 1–100)`) serta checkbox **Memerlukan Nomor Virtual Account (VA)** pada form Tambah/Edit Jenis Program Bantuan, lengkap dengan badge indikator di daftar Konfigurasi Bantuan.
+  2. Auto-Sync ke Seluruh Menu Bantuan: Memilih Jenis Bantuan pada modal Tambah Penerima dan modal Import Excel otomatis menyesuaikan mode periode default (`Semester` atau `Tahap`), dan field **Nomor Virtual / VA** di modal Edit Rekening otomatis muncul hanya untuk bantuan yang mencentang VA (seperti PIP) atau yang sudah memiliki data VA.
+
 v2.14.36
 - Menu Import Excel Fleksibel Program Bantuan & Dukungan Nomor Virtual Account (VA):
   1. Import Excel Fleksibel (`POST /api/bantuan/penerima/import` & Modal Import di `BantuanSiswaSection.tsx`): Menambahkan tombol "Import Excel" (terintegrasi RBAC `bantuan_siswa:import`) lengkap dengan Download Template `.xlsx` simpel (`nisn`, `nik`, `nama_bank`, `nomor_rekening`, `nomor_virtual`, `jumlah`, `jenis_bantuan`, `semester_tahap`, `tahun`), preview pencocokan otomatis terhadap data Dapodik (`peserta_didik`), pengaturan default Tahun/Jenis Bantuan/Semester atau Tahap bebas (1–100 ketik manual), serta opsi penanganan duplikat (Update Nominal/Rekening/VA atau Lewati).
