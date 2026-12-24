@@ -1,3 +1,9 @@
+v2.14.35
+- Perbaikan Simpan Permanen Kop Surat Dinas (SKUMPTK) & Auto-Migrasi Kolom:
+  1. Auto-Save Kop Surat Dinas Saat Upload: Pada Pengaturan Web (`SettingsSection.tsx`), gambar Kop Surat Dinas yang selesai diupload kini langsung disimpan otomatis ke database melalui `PUT /api/skumptk/config` sekaligus memperbarui `dapoy_settings_cache`, sehingga tidak hilang saat halaman di-reload dan langsung terbaca pada cetak PDF SKUMPTK.
+  2. Auto-Migrasi Satuan Kolom `kop_dinas_url` & `skumptk_config`: Menambahkan `ensureColumn` terpisah untuk `kop_dinas_url` dan `skumptk_config` pada startup `initDb()` maupun handler `POST /api/pengaturan_sekolah` dan `PUT /api/skumptk/config`, serta menjaga agar update `kop_dinas_url` tidak menimpa `skumptk_config` yang sudah tersimpan.
+  3. Sinkronisasi Cache Pengaturan (`Dashboard.tsx`): Memperbarui `localStorage` (`dapoy_settings_cache`) otomatis saat Simpan Semua Pengaturan berhasil.
+
 v2.14.34
 - Perbaikan Status Kelengkapan Data Penerima Bantuan (Bug "Kurang: Tgl Lahir"):
   1. Sinkronisasi Cek Kelengkapan dengan Data Dapodik (`peserta_didik`): Memperbaiki `getMissingFields()` pada `BantuanSiswaSection.tsx` agar memeriksa seluruh data identitas (`nama_lengkap`, `tempat_lahir`, `tanggal_lahir`, `nik`, `nama_ibu`, `nik_ibu`, `nama_ayah`, `nik_ayah`, `nomor_rekening`) dari tabel pengajuan maupun data asli Dapodik `peserta_didik` (termasuk `tanggal_lahir_fmt`), sehingga siswa yang tanggal lahirnya sudah ada tidak lagi keliru berstatus "Belum Lengkap (Kurang: Tgl Lahir)".
