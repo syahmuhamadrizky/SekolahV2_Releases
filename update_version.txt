@@ -1,3 +1,8 @@
+v2.14.41
+- Proteksi CAPTCHA Hitung (SVG) & Rate Limiting pada Link Publik Bantuan & Pembukaan Rekening:
+  1. Endpoint CAPTCHA Hitung Server-Side (`GET /api/public/captcha`) & Rate Limiter per IP: Menghasilkan gambar SVG penjumlahan/pengurangan acak dengan token sekali pakai (expired 5 menit) serta pembatasan 15 percobaan verifikasi per 15 menit per IP untuk mencegah brute-force dan spam pada `/api/public/bantuan/check-student` dan `/api/public/rekening-bantuan/check-student`.
+  2. UI CAPTCHA Ramah Orang Tua (`LaporBantuanPublic.tsx` & `PengajuanRekeningPublic.tsx`): Menampilkan gambar soal hitung + tombol muat ulang (refresh) + input angka di Step 1 verifikasi NISN/NIK & Tanggal Lahir, dan otomatis memuat soal baru setelah verifikasi gagal atau selesai.
+
 v2.14.40
 - Perbaikan Tombol "Cetak SPJ Ortu" pada Program Bantuan (`BantuanSiswaSection.tsx`):
   1. Perbaikan Referensi Data & Pop-up Cetak: Memperbaiki referensi `filteredPenerima` menjadi `filteredPenerimaList` dan membuka jendela cetak secara sinkron saat tombol diklik agar tidak terblokir pop-up blocker browser.
