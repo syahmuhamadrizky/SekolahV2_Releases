@@ -1,3 +1,8 @@
+v2.14.39
+- Perbaikan Bug Import Excel Penerima Bantuan (`students is not defined`):
+  1. Preview Live Lookup Dapodik: Mengganti pencocokan preview lokal (`students`) menjadi live lookup ke database `peserta_didik` melalui `POST /api/bantuan/siswa/lookup-bulk` sehingga membaca file Excel/CSV berjalan mulus dan langsung menampilkan Nama & Kelas siswa dari Dapodik.
+  2. Perbaikan Refresh Otomatis Setelah Import: Memperbaiki pemanggilan `fetchPenerimaBantuan()` setelah proses import selesai agar tabel Daftar Penerima langsung ter-refresh.
+
 v2.14.38
 - Dukungan Semester & Tahap Sekaligus (Format SIPINTAR/PIP Tanpa Batas Angka Tahap) & Kolom Keterangan Pencairan:
   1. Mode Periode ke-3 "Semester & Tahap (PIP)": Menambahkan opsi `both` pada `jenis_bantuan.metode_periode` di Konfigurasi Bantuan untuk program seperti PIP yang memiliki semester (`20261`/`20252`) sekaligus nomor tahap bebas tanpa batas (misal `Tahap 22`, `Tahap 235`, `Tahap 255`, dst.).
