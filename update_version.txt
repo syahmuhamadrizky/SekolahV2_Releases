@@ -1,3 +1,10 @@
+v2.14.38
+- Dukungan Semester & Tahap Sekaligus (Format SIPINTAR/PIP Tanpa Batas Angka Tahap) & Kolom Keterangan Pencairan:
+  1. Mode Periode ke-3 "Semester & Tahap (PIP)": Menambahkan opsi `both` pada `jenis_bantuan.metode_periode` di Konfigurasi Bantuan untuk program seperti PIP yang memiliki semester (`20261`/`20252`) sekaligus nomor tahap bebas tanpa batas (misal `Tahap 22`, `Tahap 235`, `Tahap 255`, dst.).
+  2. Import Excel Kompatibel SIPINTAR (`semester_id`, `tahap_id`, `keterangan`): Auto-parse `semester_id` 5 digit (`20261` → Tahun 2026 Ganjil, `20252` → Tahun 2025 Genap), `tahap_id` angka bebas berapapun, serta kolom opsional `keterangan` (auto-migrasi aman `penerima_bantuan.keterangan`) dan anti-duplikat berbasis `(siswa_id, istilah, tahun, semester, tahap)`.
+  3. Info Pencairan & VA Langsung Tampil ke Orang Tua (`LaporBantuanPublic.tsx` & `StudentBantuanSection.tsx`): Menampilkan label Semester + Tahap, badge Nomor Virtual Account (VA), dan kotak **Info Pencairan** (`keterangan`) agar orang tua langsung mengetahui status pencairan dana tanpa harus bertanya berulang kali ke sekolah.
+  4. Pengaturan Nomor WhatsApp Admin per Bantuan & Tombol Konfirmasi WA: Menambahkan kolom `wa_admin` (auto-migrasi aman pada `jenis_bantuan`) di Konfigurasi Bantuan serta tombol **Konfirmasi via WhatsApp Admin** dengan pesan otomatis berisi data siswa & program bantuan setelah laporan berhasil dikirim di Link Lapor Ortu maupun Login Siswa.
+
 v2.14.37
 - Konfigurasi Metode Periode Pencairan (Semester / Tahap) & Opsi Virtual Account (VA) per Jenis Bantuan:
   1. Pengaturan per Jenis Bantuan (`jenis_bantuan`: `metode_periode` & `pakai_virtual` dengan auto-migrasi aman): Menambahkan pilihan default **Metode Periode Pencairan** (`Semester (Ganjil / Genap)` atau `Tahap (Ketik Manual 1–100)`) serta checkbox **Memerlukan Nomor Virtual Account (VA)** pada form Tambah/Edit Jenis Program Bantuan, lengkap dengan badge indikator di daftar Konfigurasi Bantuan.
