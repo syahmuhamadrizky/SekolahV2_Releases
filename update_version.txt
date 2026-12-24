@@ -1,3 +1,8 @@
+v2.14.33
+- Tambah Cepat Multi-Siswa (NISN/NIK) & Cetak SPJ Tanda Terima Orang Tua pada Program Bantuan:
+  1. Mode Tambah Cepat Multi-Siswa (NISN / NIK / Nama) Lintas Kelas: Menambahkan tab mode baru "Tambah Cepat (NISN / NIK)" pada modal Tambah Penerima Bantuan dan modal Pembukaan Rekening Bantuan dengan pencarian dinamis 1-per-1 (tekan Enter langsung masuk antrean), paste massal banyak NISN/NIK dari Excel/WA via POST /api/bantuan/siswa/lookup-bulk (anti-duplikat & laporan kode tidak ditemukan), serta simpan sekaligus.
+  2. Cetak SPJ Tanda Terima Orang Tua (Landscape A4): Menambahkan tombol "Cetak SPJ Ortu" di Daftar Penerima dengan Kop Surat Sekolah, 12 kolom (No, Nama Siswa, Kelas, NISN, NIK, Nama Ayah, Nama Ibu, Nama Bank, Nomor Rekening, No. HP minimal 10 digit otomatis dikosongkan jika kurang, Tanggal Pencairan kosong tulis tangan, dan Tanda Tangan zig-zag), serta blok pengesahan Kepala Sekolah.
+
 v2.14.32
 - Penyempurnaan Cetak PDF SKUMPTK (Kop Dinas, Margin Rapi & Auto-Deteksi Jabatan Kepala Sekolah):
   1. Kop Surat Dinas Prioritas & Bebas Garis Ganda: Cetak PDF SKUMPTK memprioritaskan gambar Kop Dinas (kop_dinas_url) dari Pengaturan Web dengan resolusi URL lokal/Google Drive otomatis serta menghapus garis ganda berlebih di bawah gambar kop.
