@@ -1,3 +1,8 @@
+v2.14.40
+- Perbaikan Tombol "Cetak SPJ Ortu" pada Program Bantuan (`BantuanSiswaSection.tsx`):
+  1. Perbaikan Referensi Data & Pop-up Cetak: Memperbaiki referensi `filteredPenerima` menjadi `filteredPenerimaList` dan membuka jendela cetak secara sinkron saat tombol diklik agar tidak terblokir pop-up blocker browser.
+  2. Kelengkapan 12 Kolom SPJ: Memastikan seluruh 12 kolom (No, Nama Siswa, Kelas, NISN, NIK, Nama Ayah, Nama Ibu, Nama Bank, Nomor Rekening, No. HP min. 10 digit, Tanggal Pencairan kosong tulis tangan, dan Tanda Tangan zig-zag) tercetak rapi dalam format Landscape A4.
+
 v2.14.39
 - Perbaikan Bug Import Excel Penerima Bantuan (`students is not defined`):
   1. Preview Live Lookup Dapodik: Mengganti pencocokan preview lokal (`students`) menjadi live lookup ke database `peserta_didik` melalui `POST /api/bantuan/siswa/lookup-bulk` sehingga membaca file Excel/CSV berjalan mulus dan langsung menampilkan Nama & Kelas siswa dari Dapodik.
