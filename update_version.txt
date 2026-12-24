@@ -1,3 +1,8 @@
+v2.14.36
+- Menu Import Excel Fleksibel Program Bantuan & Dukungan Nomor Virtual Account (VA):
+  1. Import Excel Fleksibel (`POST /api/bantuan/penerima/import` & Modal Import di `BantuanSiswaSection.tsx`): Menambahkan tombol "Import Excel" (terintegrasi RBAC `bantuan_siswa:import`) lengkap dengan Download Template `.xlsx` simpel (`nisn`, `nik`, `nama_bank`, `nomor_rekening`, `nomor_virtual`, `jumlah`, `jenis_bantuan`, `semester_tahap`, `tahun`), preview pencocokan otomatis terhadap data Dapodik (`peserta_didik`), pengaturan default Tahun/Jenis Bantuan/Semester atau Tahap bebas (1–100 ketik manual), serta opsi penanganan duplikat (Update Nominal/Rekening/VA atau Lewati).
+  2. Kolom Nomor Virtual / VA Opsional (Auto-Migrasi Aman): Menambahkan kolom `nomor_virtual` (`VARCHAR(100) DEFAULT NULL`) pada tabel `data_bank` secara otomatis saat startup/akses, serta menampilkannya di modal Edit Rekening (opsional untuk PIP dsb.) dan Export Excel Daftar Penerima.
+
 v2.14.35
 - Perbaikan Simpan Permanen Kop Surat Dinas (SKUMPTK) & Auto-Migrasi Kolom:
   1. Auto-Save Kop Surat Dinas Saat Upload: Pada Pengaturan Web (`SettingsSection.tsx`), gambar Kop Surat Dinas yang selesai diupload kini langsung disimpan otomatis ke database melalui `PUT /api/skumptk/config` sekaligus memperbarui `dapoy_settings_cache`, sehingga tidak hilang saat halaman di-reload dan langsung terbaca pada cetak PDF SKUMPTK.
