@@ -1,3 +1,4 @@
-v2.14.62
-Catatan Rilis Pembaruan (v2.14.62):
-- Perbaikan: Fix regex pembacaan tingkat kelas siswa (extractTingkatDigit) pada verifikasi Konfirmasi Data Ijazah (/konfirmasi-ijazah) & Permohonan Perubahan Data (/ubah-data-siswa) agar siswa Kelas 6 langsung terdeteksi akurat (memprioritaskan rombel kelas reguler).
+v2.14.63
+Catatan Rilis Pembaruan (v2.14.63):
+- Penyempurnaan: NISN ditandai Read-Only (Otomatis dari Pusat) pada Konfirmasi Data Ijazah sehingga tidak diarahkan ke permohonan ubah data.
+- Penyempurnaan: Format Tanggal Lahir pada daftar Admin, Detail Bukti, Cetak Rekap TTD, dan Export Excel Konfirmasi Data Ijazah kini tampil dalam format DD MMM YYYY (contoh: 08 Agu 2014) agar mudah dibaca guru.
