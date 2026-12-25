@@ -1,3 +1,10 @@
+v2.14.44
+- Integrasi Penuh Backend & Pengaturan Web untuk Aplikasi Android Native **EduPass Siswa**:
+  1. Pengaturan WhatsApp Admin Operator & Toggle Update Periodik Mandiri (`pengaturan_sekolah`): Menambahkan kolom auto-migrasi aman `wa_admin` (WhatsApp Admin/Operator EduPass) dan saklar toggle `enable_student_periodik_edit` (default OFF, per semester) di Pengaturan Web (`SettingsSection.tsx`).
+  2. Update Data Periodik Mandiri (`PUT /api/student/profile/mandiri`): Menyimpan tinggi badan, berat badan, lingkar kepala, jarak sekolah, waktu tempuh, dan jumlah saudara langsung ke tabel standar Dapodik `peserta_didik_longitudinal` dengan validasi ganda terhadap toggle admin.
+  3. Riwayat Perubahan Mandiri Pendidikan, Pekerjaan & Penghasilan Orang Tua Anti-Sync (`riwayat_data_ortu`): Menambahkan tabel auto-create `riwayat_data_ortu`, endpoint referensi resmi Dapodik `GET /api/student/referensi-ortu`, serta `POST /api/student/profile/data-ortu` (langsung simpan tanpa verifikasi & tetap diprioritaskan pada `GET /api/student/profile` meski terjadi Sync Dapodik).
+  4. Perbaikan Mapping Kolom Approval Perubahan Data (`POST /api/pengajuan_ubah_data/:id/approve`): Memetakan alias field (`nama_lengkap` → `nama`, `hp_orang_tua` → `nomor_telepon_seluler`, `email_orang_tua` → `email`, `no_kk` → `nomor_kk`, `no_akte_lahir` → `no_registrasi_akta_lahir`, `nama_ibu` → `nama_ibu_kandung`) dan mengabaikan metadata lampiran agar approve berjalan mulus 100% sesuai kolom asli Dapodik.
+
 v2.14.43
 - Penyesuaian Lebar Gambar Kop Dinas pada Cetak PDF SKUMPTK (`SkumptkSection.tsx`):
   1. Lebar Penuh 100% Sejajar Konten: Mengubah gaya `.kop-img-wrap img` dari `max-height: 130px; object-fit: contain;` menjadi `width: 100%; height: auto; max-height: 200px;` agar gambar Kop Dinas tampil lebar proporsional dan sejajar penuh dengan garis pembatas serta isi dokumen SKUMPTK di bawahnya.
