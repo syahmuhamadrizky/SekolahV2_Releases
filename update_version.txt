@@ -1,3 +1,9 @@
+v2.14.52
+- Berita / Info Khusus Penerima Bantuan (Popup Otomatis + Ikon Info ℹ️) & Saklar ON/OFF Tanda Tangan Digital Orang Tua:
+  1. Modul **Info / Berita Khusus Penerima Bantuan** (`berita_bantuan`, tab Admin baru `BeritaBantuanPanel.tsx`, terdaftar RBAC `bantuan_siswa_berita`): Admin dapat membuat, mengedit, mengaktifkan/menonaktifkan, menyematkan (Pin), dan menghapus pemberitahuan yang ditargetkan ke **Semua Penerima Bantuan** atau **Khusus Program Tertentu** (mis. PIP / TangCer).
+  2. Keamanan Ketat & UX Popup Otomatis (`LaporBantuanPublic.tsx` & **EduPass Siswa** Android): Info hanya dikirim oleh server untuk siswa yang benar-benar terdaftar sebagai penerima bantuan; otomatis terbuka sebagai popup saat pertama kali masuk Step 2 Link Laporan Ortu maupun tab Program Bantuan Android, dan dapat dibuka kembali kapan saja lewat tombol ikon **Info (ℹ️)** ber-badge angka.
+  3. Saklar ON/OFF **Tanda Tangan Digital Orang Tua** (`jenis_bantuan.pakai_ttd_digital`, default ON): Admin dapat menonaktifkan TTD digital per jenis bantuan agar orang tua tetap datang & tanda tangan basah langsung di sekolah (kotak TTD digital otomatis disembunyikan di Link Laporan Ortu & Android).
+
 v2.14.51
 - Kontrol Admin ON/OFF Pengisian Data Bank & Upload Foto Buku Rekening oleh Orang Tua (Web + Link Laporan Ortu + Aplikasi Android EduPass Siswa):
   1. Checkbox `Izinkan Orang Tua Isi / Upload Data Bank & Foto Buku Rekening` (`jenis_bantuan.izinkan_ortu_edit_rekening`, default OFF) pada Konfigurasi Jenis Bantuan (`BantuanSiswaSection.tsx` & `server.ts`).
