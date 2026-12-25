@@ -1,3 +1,8 @@
+v2.14.47
+- Tampilan Tahun, Semester, dan Tahap pada Tab "Laporan Bantuan" di Dashboard Admin (`BantuanSiswaSection.tsx` & `server.ts`):
+  1. Menambahkan field `tahap` serta fallback `COALESCE(NULLIF(...))` untuk `tahun` dan `semester` pada endpoint `GET /api/bantuan/laporan_all`.
+  2. Menampilkan badge **Tahun**, **Semester**, dan **Tahap** secara jelas di bawah nama siswa & jenis bantuan pada setiap baris tabel Laporan Bantuan Admin agar operator dapat langsung melihat laporan mana yang sudah diisi (misalnya TangCer Tahun 2026 Ganjil (1) vs Genap (2)).
+
 v2.14.46
 - Perbaikan Akurasi Deteksi Status "Sudah Dilaporkan" pada Program Bantuan (Web Siswa, Aplikasi Android EduPass Siswa, Link Laporan Orang Tua, & Cetak Daftar Penerima):
   1. Strict Matching per `penerima_bantuan_id` & `siswa_id`: Memperbaiki query `LEFT JOIN laporan_bantuan` pada `/api/bantuan/siswa/me`, `/api/public/bantuan/check-student`, `/api/public/bantuan/select-bantuan`, serta Cetak Daftar Penerima agar tidak lagi mencocokkan laporan dari siswa lain, semester berbeda, atau tahap berbeda di tahun yang sama.
