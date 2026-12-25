@@ -1,5 +1,3 @@
-v2.14.59
-Catatan Rilis Pembaruan (v2.14.59):
-- Fitur Baru: Menu Konfirmasi Data Ujian & Ijazah (Tingkat Akhir) + Link Publik (/konfirmasi-ijazah) dengan Tanda Tangan Digital Orang Tua, Arsip Snapshot Permanen Multi-Tahun, Filter Tahun Pelajaran/Rombel/Status, Status Residu Verval PD (wajib upload KK & Akte terbaru), Cetak Rekap TTD ber-Kop Sekolah & Export Excel.
-- Fitur Baru: Pengajuan Perubahan Data kini dikunci 1 pengajuan aktif selama status Menunggu (pending), dilengkapi 3 tombol verifikasi admin (Disetujui, Perlu Perbaikan + catatan, dan Ditolak) yang otomatis membuka kembali pengajuan setelah diverifikasi.
-- Perbaikan: Fix gelar Kepala Sekolah dobel (misal S.Pd.SD, M.Pd, S.Pd.SD, M.Pd) pada Cetak Permohonan & Surat Keabsahan Data melalui deduplikasi multi-gelar di formatNamaGelar.
+v2.14.60
+Catatan Rilis Pembaruan (v2.14.60):
+- Perbaikan: Fix nama kolom Dapodik reg_akta_lahir pada menu Konfirmasi Data Ijazah, Link Publik /konfirmasi-ijazah, Link Publik /ubah-data-siswa, dan Approve Perubahan Data agar seluruh daftar siswa tingkat akhir (Kelas 6) langsung tampil lengkap.
