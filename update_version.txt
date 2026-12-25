@@ -1,3 +1,8 @@
+v2.14.48
+- Filter Lengkap pada Tab "Laporan Bantuan" di Dashboard Admin (`BantuanSiswaSection.tsx`):
+  1. Menambahkan dropdown filter **Jenis Bantuan**, **Tahun**, **Semester**, **Tahap** (otomatis muncul jika ada data tahap), tombol **Reset**, serta penghitung jumlah laporan yang tampil.
+  2. Export Excel Laporan Bantuan kini otomatis mengikuti filter yang sedang aktif dan menyertakan kolom **Tahun**, **Semester**, serta **Tahap**.
+
 v2.14.47
 - Tampilan Tahun, Semester, dan Tahap pada Tab "Laporan Bantuan" di Dashboard Admin (`BantuanSiswaSection.tsx` & `server.ts`):
   1. Menambahkan field `tahap` serta fallback `COALESCE(NULLIF(...))` untuk `tahun` dan `semester` pada endpoint `GET /api/bantuan/laporan_all`.
