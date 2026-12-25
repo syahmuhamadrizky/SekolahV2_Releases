@@ -1,4 +1,18 @@
-v2.14.63
-Catatan Rilis Pembaruan (v2.14.63):
-- Penyempurnaan: NISN ditandai Read-Only (Otomatis dari Pusat) pada Konfirmasi Data Ijazah sehingga tidak diarahkan ke permohonan ubah data.
-- Penyempurnaan: Format Tanggal Lahir pada daftar Admin, Detail Bukti, Cetak Rekap TTD, dan Export Excel Konfirmasi Data Ijazah kini tampil dalam format DD MMM YYYY (contoh: 08 Agu 2014) agar mudah dibaca guru.
+v2.14.64
+
+=== Catatan Rilis v2.14.64 ===
+- Penyempurnaan: Format Tanggal Lahir pada menu Konfirmasi Data Ijazah (tabel admin, detail bukti, cetak rekap TTD & Export Excel) menggunakan format bulan penuh DD MMMM YYYY (contoh: 08 Agustus 2014).
+
+=== Catatan Rilis v2.14.63 ===
+- Penyempurnaan: NISN ditandai Read-Only (Otomatis dari Pusat) pada Konfirmasi Data Ijazah sehingga orang tua tidak diarahkan untuk mengubah NISN.
+- Penyempurnaan: Penyesuaian tampilan format tanggal lahir pada daftar Konfirmasi Data Ijazah.
+
+=== Catatan Rilis v2.14.62 ===
+- Perbaikan: Fix deteksi tingkat kelas (extractTingkatDigit) pada verifikasi Konfirmasi Data Ijazah (/konfirmasi-ijazah) & Permohonan Perubahan Data (/ubah-data-siswa) agar siswa Kelas 6 terdeteksi akurat dengan prioritas rombel kelas reguler.
+
+=== Catatan Rilis v2.14.61 ===
+- Penyempurnaan: Nama Ibu Kandung ditetapkan sebagai data Wajib Ijazah, sedangkan Nama Ayah, Nomor KK & No. Registrasi Akta Lahir bersifat Opsional.
+- Fitur Baru: Popup notifikasi pintar ketika data opsional (Nama Ayah / No. KK / No. Akta Lahir) masih kosong, memberikan pilihan "Update / Lengkapi Data" atau "Abaikan & Lanjut TTD".
+
+=== Catatan Rilis v2.14.60 ===
+- Perbaikan: Fix nama kolom Dapodik reg_akta_lahir pada Konfirmasi Data Ijazah, Link Publik /konfirmasi-ijazah, Link Publik /ubah-data-siswa, dan Approve Perubahan Data agar seluruh daftar siswa tingkat akhir (Kelas 6) langsung tampil lengkap.
