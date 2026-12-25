@@ -30,7 +30,7 @@ import{r as u,j as a}from"./vendor-react-Cq2hLklJ.js";import{b as v,F as i}from"
   .page-portrait { width: 100%; padding: 2mm 6mm; }
   .page-landscape { page: landscapePage; page-break-before: always; width: 100%; padding: 2mm 6mm; }
   .kop-img-wrap { width: 100%; text-align: center; margin-bottom: 10px; }
-  .kop-img-wrap img { width: 100%; max-height: 130px; object-fit: contain; display: block; margin: 0 auto; }
+  .kop-img-wrap img { width: 100%; height: auto; max-height: 200px; display: block; margin: 0 auto; }
   .kop-text { text-align: center; border-bottom: 3px double #000; padding-bottom: 8px; margin-bottom: 10px; }
   .kop-pemda { font-size: 13pt; font-weight: bold; }
   .kop-dinas { font-size: 16pt; font-weight: bold; }

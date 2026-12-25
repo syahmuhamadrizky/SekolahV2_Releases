@@ -1,3 +1,7 @@
+v2.14.43
+- Penyesuaian Lebar Gambar Kop Dinas pada Cetak PDF SKUMPTK (`SkumptkSection.tsx`):
+  1. Lebar Penuh 100% Sejajar Konten: Mengubah gaya `.kop-img-wrap img` dari `max-height: 130px; object-fit: contain;` menjadi `width: 100%; height: auto; max-height: 200px;` agar gambar Kop Dinas tampil lebar proporsional dan sejajar penuh dengan garis pembatas serta isi dokumen SKUMPTK di bawahnya.
+
 v2.14.42
 - Perbaikan Tombol WhatsApp Admin Pasca Laporan, Fix Bug Deteksi Barang pada Bantuan Uang, & Auto-Compress Foto (> 2 MB → ≤ 1 MB):
   1. Perbaikan Tombol Konfirmasi WhatsApp Admin: Menambahkan kolom `jb.wa_admin` pada query `/api/public/bantuan/select-bantuan` serta fallback ke `selectedBantuanItem.wa_admin` agar tombol hijau **Konfirmasi via WhatsApp Admin** langsung tampil di halaman sukses Step 4 setelah orang tua mengirim laporan.
