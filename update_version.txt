@@ -1,3 +1,7 @@
+v2.14.50
+- Perbaikan Crash Halaman Sukses Link Laporan Orang Tua (`formTanggalPencairan is not defined`):
+  1. Memperbaiki typo nama variabel `formTanggalPencairan` menjadi `formTglPencairan` pada Step 4 (halaman sukses & tombol WhatsApp Admin) di `LaporBantuanPublic.tsx` sehingga halaman konfirmasi laporan & tombol Kirim WhatsApp tampil mulus tanpa error.
+
 v2.14.49
 - Perbaikan Deteksi Kategori Uang vs Barang pada Cetak PDF Laporan Bantuan (`GET /api/bantuan/laporan/:id/cetak`):
   1. Memperbaiki logika `isBarang` agar string array kosong `"[]"` pada `items_barang`/`items_diterima` tidak lagi memaksa bantuan berkategori **Uang** (seperti TangCer / PIP) tercetak sebagai "LAPORAN PENYERAHAN BANTUAN BARANG".
