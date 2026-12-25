@@ -1,5 +1,5 @@
-v2.14.58
-Catatan Rilis Pembaruan (v2.14.58):
-- Fitur Baru: Kontrol ON/OFF Permohonan Perubahan Data Kependudukan (Wajib KK & Akte) per Tingkat Kelas (misal hanya Kelas 6 atau Kelas 5 & 6) langsung di menu Permohonan Perubahan Data — sinkron otomatis ke Link Publik, Portal Web Siswa & Aplikasi Android EduPass Siswa.
-- Fitur Baru: Link Publik Tanpa Login (/ubah-data-siswa) untuk orang tua mengajukan perbaikan data kependudukan (Wajib Upload Foto KK & Akte Kelahiran, CAPTCHA Hitung, auto-compress <= 1MB & tombol konfirmasi WA Admin).
-- Fitur Baru: Kolom Pencarian, Filter Tingkat Kelas, Filter Status, dan Hapus Massal (Bulk Delete) pada menu Permohonan Perubahan Data untuk cleaning data yang sudah tidak efektif.
+v2.14.59
+Catatan Rilis Pembaruan (v2.14.59):
+- Fitur Baru: Menu Konfirmasi Data Ujian & Ijazah (Tingkat Akhir) + Link Publik (/konfirmasi-ijazah) dengan Tanda Tangan Digital Orang Tua, Arsip Snapshot Permanen Multi-Tahun, Filter Tahun Pelajaran/Rombel/Status, Status Residu Verval PD (wajib upload KK & Akte terbaru), Cetak Rekap TTD ber-Kop Sekolah & Export Excel.
+- Fitur Baru: Pengajuan Perubahan Data kini dikunci 1 pengajuan aktif selama status Menunggu (pending), dilengkapi 3 tombol verifikasi admin (Disetujui, Perlu Perbaikan + catatan, dan Ditolak) yang otomatis membuka kembali pengajuan setelah diverifikasi.
+- Perbaikan: Fix gelar Kepala Sekolah dobel (misal S.Pd.SD, M.Pd, S.Pd.SD, M.Pd) pada Cetak Permohonan & Surat Keabsahan Data melalui deduplikasi multi-gelar di formatNamaGelar.
