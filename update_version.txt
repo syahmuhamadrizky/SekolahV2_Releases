@@ -1,3 +1,8 @@
+v2.14.49
+- Perbaikan Deteksi Kategori Uang vs Barang pada Cetak PDF Laporan Bantuan (`GET /api/bantuan/laporan/:id/cetak`):
+  1. Memperbaiki logika `isBarang` agar string array kosong `"[]"` pada `items_barang`/`items_diterima` tidak lagi memaksa bantuan berkategori **Uang** (seperti TangCer / PIP) tercetak sebagai "LAPORAN PENYERAHAN BANTUAN BARANG".
+  2. Memastikan judul cetak, rincian nominal transfer, dan **Foto Buku Rekening** tampil penuh sebagaimana mestinya untuk bantuan uang.
+
 v2.14.48
 - Filter Lengkap pada Tab "Laporan Bantuan" di Dashboard Admin (`BantuanSiswaSection.tsx`):
   1. Menambahkan dropdown filter **Jenis Bantuan**, **Tahun**, **Semester**, **Tahap** (otomatis muncul jika ada data tahap), tombol **Reset**, serta penghitung jumlah laporan yang tampil.
