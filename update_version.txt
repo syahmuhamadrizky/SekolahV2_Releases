@@ -1,3 +1,10 @@
+v2.14.51
+- Kontrol Admin ON/OFF Pengisian Data Bank & Upload Foto Buku Rekening oleh Orang Tua (Web + Link Laporan Ortu + Aplikasi Android EduPass Siswa):
+  1. Checkbox `Izinkan Orang Tua Isi / Upload Data Bank & Foto Buku Rekening` (`jenis_bantuan.izinkan_ortu_edit_rekening`, default OFF) pada Konfigurasi Jenis Bantuan (`BantuanSiswaSection.tsx` & `server.ts`).
+  2. Validasi Keamanan Server (`POST /api/bantuan/rekening/:siswa_id/:istilah`): Menolak perubahan rekening dari akun siswa/orang tua apabila saklar sedang OFF (terkunci aman oleh Admin).
+  3. Link Laporan Orang Tua (`LaporBantuanPublic.tsx`) & Aplikasi Android **EduPass Siswa**: Menyembunyikan/mengunci upload Foto Buku Rekening saat saklar OFF, dan otomatis menampilkan tombol **Upload Foto Buku Rekening / Data Bank** (auto-compress ≤ 1 MB) saat saklar diaktifkan (ON) oleh Admin.
+  4. Perbaikan Tambahan `POST /api/public/bantuan/submit`: Mengikat pencocokan laporan eksisting secara ketat ke `bantuan_id` agar pengiriman laporan semester/tahap baru tidak menimpa laporan semester/tahap sebelumnya.
+
 v2.14.50
 - Perbaikan Crash Halaman Sukses Link Laporan Orang Tua (`formTanggalPencairan is not defined`):
   1. Memperbaiki typo nama variabel `formTanggalPencairan` menjadi `formTglPencairan` pada Step 4 (halaman sukses & tombol WhatsApp Admin) di `LaporBantuanPublic.tsx` sehingga halaman konfirmasi laporan & tombol Kirim WhatsApp tampil mulus tanpa error.
