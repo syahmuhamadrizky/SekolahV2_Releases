@@ -1,3 +1,9 @@
+v2.14.45
+- Perbaikan Kontras Tombol Web Publik (SPMB, Akademik, Portal SPMB) & Penyempurnaan Nominal/Tanda Terima Bantuan EduPass Siswa:
+  1. Perbaikan Tombol Putih-di-Atas-Putih (`SPMB.tsx`, `Academic.tsx`, `SpmbPortal.tsx`): Memperbaiki class `bg-white dark:bg-slate-900/10` menjadi glass transparan `bg-white/15 hover:bg-white/25 border border-white/25 text-white backdrop-blur-md` sehingga tombol **PRASPMB**, **Download**, **Jadwal**, dan **Keluar** selalu terbaca jelas di semua warna tema publik.
+  2. Nominal Bantuan Otomatis pada `/api/bantuan/siswa/me`: Mengembalikan `COALESCE(NULLIF(lb.nominal, 0), NULLIF(pb.nominal, 0), jb.default_nominal) as nominal` agar nominal bantuan yang telah diinput admin langsung muncul otomatis saat orang tua membuka form laporan di aplikasi Android **EduPass Siswa** maupun web siswa.
+  3. Tanda Terima Digital & Tombol Edit Laporan Bantuan di **EduPass Siswa**: Menambahkan tampilan **Tanda Terima Laporan Bantuan** setelah orang tua melapor, serta memastikan tombol **Edit Laporan Bantuan (Diizinkan Admin)** otomatis muncul saat admin mengaktifkan izin edit.
+
 v2.14.44
 - Integrasi Penuh Backend & Pengaturan Web untuk Aplikasi Android Native **EduPass Siswa**:
   1. Pengaturan WhatsApp Admin Operator & Toggle Update Periodik Mandiri (`pengaturan_sekolah`): Menambahkan kolom auto-migrasi aman `wa_admin` (WhatsApp Admin/Operator EduPass) dan saklar toggle `enable_student_periodik_edit` (default OFF, per semester) di Pengaturan Web (`SettingsSection.tsx`).
