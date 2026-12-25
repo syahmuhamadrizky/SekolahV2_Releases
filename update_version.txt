@@ -1,1 +1,5 @@
-v2.14.56
+v2.14.57
+Catatan Rilis Pembaruan (v2.14.57):
+- Fitur Baru: Tab Pengajuan PKH / KKS, Yatim-Piatu & SKTM Kelurahan (/pengajuan-afirmasi) dengan Wajib No. KK & Foto KK (auto-compress <= 1MB), CAPTCHA Hitung, Ikon Riwayat Bantuan Pernah Diterima, Auto-Sync KK/HP/KPS/KKS ke data Dapodik lokal, & Export Excel.
+- Fitur Baru: Tab Kuesioner Analisis Kelayakan Bantuan (/kuesioner-bantuan) dengan 35 Bank Soal (default 3 Wajib: PKH, Penghasilan, Kendaraan + 17 Acak), Zero-Leak Rahasia Admin, Deteksi Kontradiksi Otomatis, Monitoring Belum Mengisi & Export Excel.
+- Perbaikan: Fix error CheckCircle is not defined pada halaman Program Bantuan, perbaikan tampilan Catatan Rilis, edit Tahun/Semester/Tahap satuan pada Laporan Bantuan, dan sinkronisasi periode antar Admin, Link Ortu & Android.
