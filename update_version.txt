@@ -1,3 +1,9 @@
+v2.14.42
+- Perbaikan Tombol WhatsApp Admin Pasca Laporan, Fix Bug Deteksi Barang pada Bantuan Uang, & Auto-Compress Foto (> 2 MB → ≤ 1 MB):
+  1. Perbaikan Tombol Konfirmasi WhatsApp Admin: Menambahkan kolom `jb.wa_admin` pada query `/api/public/bantuan/select-bantuan` serta fallback ke `selectedBantuanItem.wa_admin` agar tombol hijau **Konfirmasi via WhatsApp Admin** langsung tampil di halaman sukses Step 4 setelah orang tua mengirim laporan.
+  2. Perbaikan Deteksi Barang vs Uang pada Laporan Bantuan: Memperbaiki pengecekan `isBarang` pada `BantuanSiswaSection.tsx` agar string array kosong `"[]"` pada `items_barang`/`items_diterima` tidak lagi membuat bantuan kategori Uang/Transfer terbaca sebagai Paket Barang, serta menyimpan `NULL` untuk bantuan uang di `server.ts`.
+  3. Auto-Compress Foto Otomatis (`src/utils/imageCompressor.ts`): Foto yang diupload orang tua pada Link Laporan Bantuan (`LaporBantuanPublic.tsx`) maupun Pembukaan Rekening (`PengajuanRekeningPublic.tsx`) dengan ukuran > 2 MB (hingga 15 MB dari kamera HP) kini otomatis dikompres menjadi ≤ 1 MB dengan resolusi tetap tajam (maks. 1920px) sehingga dokumen KTP/KK/Buku Rekening/Struk tetap jelas terbaca.
+
 v2.14.41
 - Proteksi CAPTCHA Hitung (SVG) & Rate Limiting pada Link Publik Bantuan & Pembukaan Rekening:
   1. Endpoint CAPTCHA Hitung Server-Side (`GET /api/public/captcha`) & Rate Limiter per IP: Menghasilkan gambar SVG penjumlahan/pengurangan acak dengan token sekali pakai (expired 5 menit) serta pembatasan 15 percobaan verifikasi per 15 menit per IP untuk mencegah brute-force dan spam pada `/api/public/bantuan/check-student` dan `/api/public/rekening-bantuan/check-student`.
