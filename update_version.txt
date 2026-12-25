@@ -1,3 +1,8 @@
+v2.14.46
+- Perbaikan Akurasi Deteksi Status "Sudah Dilaporkan" pada Program Bantuan (Web Siswa, Aplikasi Android EduPass Siswa, Link Laporan Orang Tua, & Cetak Daftar Penerima):
+  1. Strict Matching per `penerima_bantuan_id` & `siswa_id`: Memperbaiki query `LEFT JOIN laporan_bantuan` pada `/api/bantuan/siswa/me`, `/api/public/bantuan/check-student`, `/api/public/bantuan/select-bantuan`, serta Cetak Daftar Penerima agar tidak lagi mencocokkan laporan dari siswa lain, semester berbeda, atau tahap berbeda di tahun yang sama.
+  2. Fallback Data Lama yang Aman: Pencocokan tanpa `bantuan_id` hanya berlaku jika `bantuan_id IS NULL/0` dan wajib cocok persis pada `siswa_id`, `istilah`, `tahun`, `semester`, serta `tahap`.
+
 v2.14.45
 - Perbaikan Kontras Tombol Web Publik (SPMB, Akademik, Portal SPMB) & Penyempurnaan Nominal/Tanda Terima Bantuan EduPass Siswa:
   1. Perbaikan Tombol Putih-di-Atas-Putih (`SPMB.tsx`, `Academic.tsx`, `SpmbPortal.tsx`): Memperbaiki class `bg-white dark:bg-slate-900/10` menjadi glass transparan `bg-white/15 hover:bg-white/25 border border-white/25 text-white backdrop-blur-md` sehingga tombol **PRASPMB**, **Download**, **Jadwal**, dan **Keluar** selalu terbaca jelas di semua warna tema publik.
