@@ -20,7 +20,7 @@ import{r as l,j as e}from"./vendor-react-Cq2hLklJ.js";import{u as I,w as ne}from
                     th, td { border: 1px solid #334155; padding: 5px 6px; vertical-align: middle; }
                     th { background: #f1f5f9; font-weight: bold; text-transform: uppercase; font-size: 10px; }
                     .kop { text-align: center; margin-bottom: 12px; width: 100%; }
-                    .kop img { width: 100%; max-width: 100%; max-height: 195px; height: auto; object-fit: contain; display: block; margin: 0 auto; }
+                    .kop img { width: 100%; max-width: 100%; max-height: 260px; height: auto; object-fit: contain; display: block; margin: 0 auto; }
                 </style>
             </head>
             <body>

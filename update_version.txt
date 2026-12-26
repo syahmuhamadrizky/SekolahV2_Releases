@@ -1,4 +1,7 @@
-v2.14.67
+v2.14.68
+
+=== Catatan Rilis v2.14.68 ===
+- Penyempurnaan: Default Nomor Surat Keterangan Aktivasi Rekening diatur ke "421.2 /      /SDN.TT1/ 2026" (spasi tetap terjaga saat dicetak untuk penulisan nomor urut) serta ukuran Kop Sekolah pada Surat Aktivasi Rekening dan Cetak Rekap Konfirmasi Ijazah diperlebar maksimal.
 
 === Catatan Rilis v2.14.67 ===
 - Fitur Baru: Cetak Surat Keterangan Aktivasi Rekening pada menu Program Bantuan (tab Daftar Penerima Bantuan), mendukung cetak per-siswa maupun cetak masal sesuai filter (1 siswa = 1 halaman A4 Portrait) lengkap dengan Kop Sekolah, Identitas Kepala Sekolah (format gelar baku), Nama Siswa, Tempat/Tgl Lahir, NISN, Kelas, Nama Ibu Kandung, Nama Bank, Nomor Rekening, Nomor Virtual, pengaturan Nomor/Tanggal/Penutup surat, dan blok TTD Kepala Sekolah.
@@ -11,7 +14,3 @@ v2.14.67
 
 === Catatan Rilis v2.14.64 ===
 - Penyempurnaan: Format Tanggal Lahir pada menu Konfirmasi Data Ijazah (tabel admin, detail bukti, cetak rekap TTD & Export Excel) menggunakan format bulan penuh DD MMMM YYYY (contoh: 08 Agustus 2014).
-
-=== Catatan Rilis v2.14.63 ===
-- Penyempurnaan: NISN ditandai Read-Only (Otomatis dari Pusat) pada Konfirmasi Data Ijazah sehingga orang tua tidak diarahkan untuk mengubah NISN.
-- Penyempurnaan: Penyesuaian tampilan format tanggal lahir pada daftar Konfirmasi Data Ijazah.
