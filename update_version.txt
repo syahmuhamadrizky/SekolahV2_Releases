@@ -1,4 +1,7 @@
-v2.14.66
+v2.14.67
+
+=== Catatan Rilis v2.14.67 ===
+- Fitur Baru: Cetak Surat Keterangan Aktivasi Rekening pada menu Program Bantuan (tab Daftar Penerima Bantuan), mendukung cetak per-siswa maupun cetak masal sesuai filter (1 siswa = 1 halaman A4 Portrait) lengkap dengan Kop Sekolah, Identitas Kepala Sekolah (format gelar baku), Nama Siswa, Tempat/Tgl Lahir, NISN, Kelas, Nama Ibu Kandung, Nama Bank, Nomor Rekening, Nomor Virtual, pengaturan Nomor/Tanggal/Penutup surat, dan blok TTD Kepala Sekolah.
 
 === Catatan Rilis v2.14.66 ===
 - Perbaikan: Ukuran gambar Kop Sekolah pada Cetak Rekap Konfirmasi Data Ujian & Ijazah (A4 Landscape) diperlebar penuh (width 100%, max-height 195px) dan menggunakan resolusi asli penuh agar proporsional dan tajam mengikuti lebar tabel.
@@ -12,6 +15,3 @@ v2.14.66
 === Catatan Rilis v2.14.63 ===
 - Penyempurnaan: NISN ditandai Read-Only (Otomatis dari Pusat) pada Konfirmasi Data Ijazah sehingga orang tua tidak diarahkan untuk mengubah NISN.
 - Penyempurnaan: Penyesuaian tampilan format tanggal lahir pada daftar Konfirmasi Data Ijazah.
-
-=== Catatan Rilis v2.14.62 ===
-- Perbaikan: Fix deteksi tingkat kelas (extractTingkatDigit) pada verifikasi Konfirmasi Data Ijazah (/konfirmasi-ijazah) & Permohonan Perubahan Data (/ubah-data-siswa) agar siswa Kelas 6 terdeteksi akurat dengan prioritas rombel kelas reguler.
