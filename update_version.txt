@@ -1,4 +1,9 @@
-v2.14.74
+v2.14.75
+
+=== Catatan Rilis v2.14.75 ===
+- Fitur Baru EduPass Guru v1.3.0 & Backend (/api/guru-app/*):
+  - Profil Guru dipecah menjadi 6 Tab (Biodata, Alamat & Kontak, Kepegawaian, Pendidikan, Rekening, Gaji Berkala) bersifat Read-Only, namun guru dapat mengganti/upload Foto Profil sendiri (/api/guru-app/profile/photo).
+  - Menu Konfirmasi Data Ijazah (/api/guru-app/konfirmasi-ijazah) tampil khusus untuk Wali Kelas Tingkat Akhir untuk memantau status konfirmasi, TTD orang tua, dan status residu siswa di kelas binaannya.
 
 === Catatan Rilis v2.14.74 ===
 - Fitur Baru: Pilihan Tingkat Kelas Libur (Semua Kelas atau kelas tertentu, misal Kelas 1-5 saat Kelas 6 Ujian) pada Kalender Akademik, terintegrasi otomatis ke Absensi Web & EduPass Guru (kelas yang libur terkunci dengan keterangan judul & deskripsi libur, kelas lain tetap normal).
@@ -12,7 +17,3 @@ v2.14.74
 
 === Catatan Rilis v2.14.71 ===
 - Fitur Baru: Penandaan Pelanggaran & Blacklist ("TIDAK DIAJUKAN LAGI") pada Daftar Penerima Bantuan. Sistem otomatis mendeteksi riwayat Pelanggaran Siswa dan Surat Panggilan Orang Tua (muncul badge merah/oranye klik-able di bawah nama siswa), dilengkapi filter disiplin, modal riwayat pelanggaran lengkap, serta tombol tandai/cabut "Tidak Diajukan Lagi" lintas tahun & lintas program bantuan.
-
-=== Catatan Rilis v2.14.70 ===
-- Fitur Baru: Modal Checkbox Pilih Kolom pada Cetak Rekap Status Permohonan Perubahan Data Siswa (dengan preset "Mode Share Ortu (Aman Privasi)" dan "Mode Lengkap (Arsip Admin)" serta opsi sembunyikan nilai angka data pribadi) agar rekap aman dibagikan ke grup orang tua tanpa menyebarkan NIK/KK/Akte/Alamat.
-- Perbaikan: Kop Sekolah pada Cetak Rekap Permohonan Ubah Data dan Cetak Rekap Konfirmasi Ijazah kini melebar 100% penuh mengikuti lebar tabel (tanpa tertahan max-height), serta perbaikan hitungan ringkasan status Menunggu (case-insensitive).
