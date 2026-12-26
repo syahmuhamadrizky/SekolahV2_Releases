@@ -1,4 +1,7 @@
-v2.14.72
+v2.14.73
+
+=== Catatan Rilis v2.14.73 ===
+- Perbaikan EduPass Guru Backend (/api/guru-app/*): Pemilihan rombel binaan Guru Kelas kini memprioritaskan rombel kelas reguler dengan jumlah siswa aktif terbanyak & semester terbaru (plus fallback nama rombel) agar seluruh siswa kelas langsung tampil di Absensi & Absen Ekskul, dukungan semua format JSON data_absen_siswa ekskul, serta endpoint baru /api/guru-app/pelanggaran-options untuk dropdown Kategori & Jenis Pelanggaran otomatis dari web sekolah.
 
 === Catatan Rilis v2.14.72 ===
 - Fitur Baru: Backend API khusus aplikasi Android native "EduPass Guru" (/api/guru-app/*) yang dikhususkan hanya untuk Guru Kelas / Wali Kelas, mencakup Profil Guru (read-only), Absensi Siswa Kelas Binaan, Catatan Pelanggaran Siswa Kelas Binaan, SKUMPTK pribadi, Absen Ekstrakurikuler siswa kelasnya (read-only), Program Bantuan siswa kelasnya (read-only), dan Quick Link.
@@ -12,6 +15,3 @@ v2.14.72
 
 === Catatan Rilis v2.14.69 ===
 - Fitur Baru: Cetak Rekap Status Permohonan Perubahan Data Siswa (A4 Landscape) pada menu Permintaan Ubah Data, mendukung cetak sesuai filter aktif atau data terpilih, lengkap dengan Kop Sekolah lebar penuh, ringkasan jumlah per status (Disetujui, Menunggu, Perlu Perbaikan, Ditolak), rincian perubahan yang diajukan, kolom Catatan Admin bila terdapat catatan, serta blok TTD Kepala Sekolah.
-
-=== Catatan Rilis v2.14.68 ===
-- Penyempurnaan: Default Nomor Surat Keterangan Aktivasi Rekening diatur ke "421.2 /      /SDN.TT1/ 2026" (spasi tetap terjaga saat dicetak untuk penulisan nomor urut) serta ukuran Kop Sekolah pada Surat Aktivasi Rekening dan Cetak Rekap Konfirmasi Ijazah diperlebar maksimal.
