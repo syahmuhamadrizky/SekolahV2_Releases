@@ -1,4 +1,7 @@
-v2.14.70
+v2.14.71
+
+=== Catatan Rilis v2.14.71 ===
+- Fitur Baru: Penandaan Pelanggaran & Blacklist ("TIDAK DIAJUKAN LAGI") pada Daftar Penerima Bantuan. Sistem otomatis mendeteksi riwayat Pelanggaran Siswa dan Surat Panggilan Orang Tua (muncul badge merah/oranye klik-able di bawah nama siswa), dilengkapi filter disiplin, modal riwayat pelanggaran lengkap, serta tombol tandai/cabut "Tidak Diajukan Lagi" lintas tahun & lintas program bantuan.
 
 === Catatan Rilis v2.14.70 ===
 - Fitur Baru: Modal Checkbox Pilih Kolom pada Cetak Rekap Status Permohonan Perubahan Data Siswa (dengan preset "Mode Share Ortu (Aman Privasi)" dan "Mode Lengkap (Arsip Admin)" serta opsi sembunyikan nilai angka data pribadi) agar rekap aman dibagikan ke grup orang tua tanpa menyebarkan NIK/KK/Akte/Alamat.
@@ -12,6 +15,3 @@ v2.14.70
 
 === Catatan Rilis v2.14.67 ===
 - Fitur Baru: Cetak Surat Keterangan Aktivasi Rekening pada menu Program Bantuan (tab Daftar Penerima Bantuan), mendukung cetak per-siswa maupun cetak masal sesuai filter (1 siswa = 1 halaman A4 Portrait) lengkap dengan Kop Sekolah, Identitas Kepala Sekolah (format gelar baku), Nama Siswa, Tempat/Tgl Lahir, NISN, Kelas, Nama Ibu Kandung, Nama Bank, Nomor Rekening, Nomor Virtual, pengaturan Nomor/Tanggal/Penutup surat, dan blok TTD Kepala Sekolah.
-
-=== Catatan Rilis v2.14.66 ===
-- Perbaikan: Ukuran gambar Kop Sekolah pada Cetak Rekap Konfirmasi Data Ujian & Ijazah (A4 Landscape) diperlebar penuh (width 100%, max-height 195px) dan menggunakan resolusi asli penuh agar proporsional dan tajam mengikuti lebar tabel.
