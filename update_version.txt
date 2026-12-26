@@ -1,4 +1,8 @@
-v2.14.73
+v2.14.74
+
+=== Catatan Rilis v2.14.74 ===
+- Fitur Baru: Pilihan Tingkat Kelas Libur (Semua Kelas atau kelas tertentu, misal Kelas 1-5 saat Kelas 6 Ujian) pada Kalender Akademik, terintegrasi otomatis ke Absensi Web & EduPass Guru (kelas yang libur terkunci dengan keterangan judul & deskripsi libur, kelas lain tetap normal).
+- Perbaikan EduPass Guru v1.2.0: Format tanggal DD-MM-YYYY di seluruh menu, DatePicker kalender langsung pada Absensi, filter Absen Ekskul memakai Nama Ekskul asli (bukan materi/nama sesi), serta Program Bantuan khusus siswa aktif kelas pada tahun berjalan (tanpa chip/label Tidak Diajukan).
 
 === Catatan Rilis v2.14.73 ===
 - Perbaikan EduPass Guru Backend (/api/guru-app/*): Pemilihan rombel binaan Guru Kelas kini memprioritaskan rombel kelas reguler dengan jumlah siswa aktif terbanyak & semester terbaru (plus fallback nama rombel) agar seluruh siswa kelas langsung tampil di Absensi & Absen Ekskul, dukungan semua format JSON data_absen_siswa ekskul, serta endpoint baru /api/guru-app/pelanggaran-options untuk dropdown Kategori & Jenis Pelanggaran otomatis dari web sekolah.
@@ -12,6 +16,3 @@ v2.14.73
 === Catatan Rilis v2.14.70 ===
 - Fitur Baru: Modal Checkbox Pilih Kolom pada Cetak Rekap Status Permohonan Perubahan Data Siswa (dengan preset "Mode Share Ortu (Aman Privasi)" dan "Mode Lengkap (Arsip Admin)" serta opsi sembunyikan nilai angka data pribadi) agar rekap aman dibagikan ke grup orang tua tanpa menyebarkan NIK/KK/Akte/Alamat.
 - Perbaikan: Kop Sekolah pada Cetak Rekap Permohonan Ubah Data dan Cetak Rekap Konfirmasi Ijazah kini melebar 100% penuh mengikuti lebar tabel (tanpa tertahan max-height), serta perbaikan hitungan ringkasan status Menunggu (case-insensitive).
-
-=== Catatan Rilis v2.14.69 ===
-- Fitur Baru: Cetak Rekap Status Permohonan Perubahan Data Siswa (A4 Landscape) pada menu Permintaan Ubah Data, mendukung cetak sesuai filter aktif atau data terpilih, lengkap dengan Kop Sekolah lebar penuh, ringkasan jumlah per status (Disetujui, Menunggu, Perlu Perbaikan, Ditolak), rincian perubahan yang diajukan, kolom Catatan Admin bila terdapat catatan, serta blok TTD Kepala Sekolah.
