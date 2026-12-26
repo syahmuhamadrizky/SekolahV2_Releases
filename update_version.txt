@@ -1,4 +1,7 @@
-v2.14.64
+v2.14.65
+
+=== Catatan Rilis v2.14.65 ===
+- Perbaikan: Resolusi tampilan foto dokumen Google Drive (KK, Akta Kelahiran, Kartu PKH, SKTM, Buku Rekening, Selfie & Bukti Transaksi) pada Permintaan Ubah Data, Pengajuan PKH/Afirmasi, dan Laporan Bantuan ditingkatkan dari thumbnail 400px (=s400) menjadi tajam HD (=s1600) untuk preview dan 100% resolusi asli (=s0) saat dibuka penuh di tab baru. Seluruh foto lama langsung jernih tanpa perlu upload ulang.
 
 === Catatan Rilis v2.14.64 ===
 - Penyempurnaan: Format Tanggal Lahir pada menu Konfirmasi Data Ijazah (tabel admin, detail bukti, cetak rekap TTD & Export Excel) menggunakan format bulan penuh DD MMMM YYYY (contoh: 08 Agustus 2014).
@@ -13,6 +16,3 @@ v2.14.64
 === Catatan Rilis v2.14.61 ===
 - Penyempurnaan: Nama Ibu Kandung ditetapkan sebagai data Wajib Ijazah, sedangkan Nama Ayah, Nomor KK & No. Registrasi Akta Lahir bersifat Opsional.
 - Fitur Baru: Popup notifikasi pintar ketika data opsional (Nama Ayah / No. KK / No. Akta Lahir) masih kosong, memberikan pilihan "Update / Lengkapi Data" atau "Abaikan & Lanjut TTD".
-
-=== Catatan Rilis v2.14.60 ===
-- Perbaikan: Fix nama kolom Dapodik reg_akta_lahir pada Konfirmasi Data Ijazah, Link Publik /konfirmasi-ijazah, Link Publik /ubah-data-siswa, dan Approve Perubahan Data agar seluruh daftar siswa tingkat akhir (Kelas 6) langsung tampil lengkap.
