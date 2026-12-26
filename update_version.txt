@@ -1,4 +1,7 @@
-v2.14.68
+v2.14.69
+
+=== Catatan Rilis v2.14.69 ===
+- Fitur Baru: Cetak Rekap Status Permohonan Perubahan Data Siswa (A4 Landscape) pada menu Permintaan Ubah Data, mendukung cetak sesuai filter aktif atau data terpilih, lengkap dengan Kop Sekolah lebar penuh, ringkasan jumlah per status (Disetujui, Menunggu, Perlu Perbaikan, Ditolak), rincian perubahan yang diajukan, kolom Catatan Admin bila terdapat catatan, serta blok TTD Kepala Sekolah.
 
 === Catatan Rilis v2.14.68 ===
 - Penyempurnaan: Default Nomor Surat Keterangan Aktivasi Rekening diatur ke "421.2 /      /SDN.TT1/ 2026" (spasi tetap terjaga saat dicetak untuk penulisan nomor urut) serta ukuran Kop Sekolah pada Surat Aktivasi Rekening dan Cetak Rekap Konfirmasi Ijazah diperlebar maksimal.
@@ -11,6 +14,3 @@ v2.14.68
 
 === Catatan Rilis v2.14.65 ===
 - Perbaikan: Resolusi tampilan foto dokumen Google Drive (KK, Akta Kelahiran, Kartu PKH, SKTM, Buku Rekening, Selfie & Bukti Transaksi) pada Permintaan Ubah Data, Pengajuan PKH/Afirmasi, dan Laporan Bantuan ditingkatkan dari thumbnail 400px (=s400) menjadi tajam HD (=s1600) untuk preview dan 100% resolusi asli (=s0) saat dibuka penuh di tab baru. Seluruh foto lama langsung jernih tanpa perlu upload ulang.
-
-=== Catatan Rilis v2.14.64 ===
-- Penyempurnaan: Format Tanggal Lahir pada menu Konfirmasi Data Ijazah (tabel admin, detail bukti, cetak rekap TTD & Export Excel) menggunakan format bulan penuh DD MMMM YYYY (contoh: 08 Agustus 2014).
