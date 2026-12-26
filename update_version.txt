@@ -1,4 +1,7 @@
-v2.14.71
+v2.14.72
+
+=== Catatan Rilis v2.14.72 ===
+- Fitur Baru: Backend API khusus aplikasi Android native "EduPass Guru" (/api/guru-app/*) yang dikhususkan hanya untuk Guru Kelas / Wali Kelas, mencakup Profil Guru (read-only), Absensi Siswa Kelas Binaan, Catatan Pelanggaran Siswa Kelas Binaan, SKUMPTK pribadi, Absen Ekstrakurikuler siswa kelasnya (read-only), Program Bantuan siswa kelasnya (read-only), dan Quick Link.
 
 === Catatan Rilis v2.14.71 ===
 - Fitur Baru: Penandaan Pelanggaran & Blacklist ("TIDAK DIAJUKAN LAGI") pada Daftar Penerima Bantuan. Sistem otomatis mendeteksi riwayat Pelanggaran Siswa dan Surat Panggilan Orang Tua (muncul badge merah/oranye klik-able di bawah nama siswa), dilengkapi filter disiplin, modal riwayat pelanggaran lengkap, serta tombol tandai/cabut "Tidak Diajukan Lagi" lintas tahun & lintas program bantuan.
@@ -12,6 +15,3 @@ v2.14.71
 
 === Catatan Rilis v2.14.68 ===
 - Penyempurnaan: Default Nomor Surat Keterangan Aktivasi Rekening diatur ke "421.2 /      /SDN.TT1/ 2026" (spasi tetap terjaga saat dicetak untuk penulisan nomor urut) serta ukuran Kop Sekolah pada Surat Aktivasi Rekening dan Cetak Rekap Konfirmasi Ijazah diperlebar maksimal.
-
-=== Catatan Rilis v2.14.67 ===
-- Fitur Baru: Cetak Surat Keterangan Aktivasi Rekening pada menu Program Bantuan (tab Daftar Penerima Bantuan), mendukung cetak per-siswa maupun cetak masal sesuai filter (1 siswa = 1 halaman A4 Portrait) lengkap dengan Kop Sekolah, Identitas Kepala Sekolah (format gelar baku), Nama Siswa, Tempat/Tgl Lahir, NISN, Kelas, Nama Ibu Kandung, Nama Bank, Nomor Rekening, Nomor Virtual, pengaturan Nomor/Tanggal/Penutup surat, dan blok TTD Kepala Sekolah.
