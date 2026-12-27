@@ -1,4 +1,8 @@
-v2.14.75
+v2.14.76
+
+=== Catatan Rilis v2.14.76 ===
+- Fitur Baru: Tampilan Kalender Bulanan Interaktif (Senin-Minggu) pada menu Kalender Akademik & Hari Libur. Admin dapat langsung klik tanggal untuk menambah/edit agenda, atau mengaktifkan Mode Pilih Banyak Tanggal (berurutan maupun terpencar sekaligus) lengkap dengan pilihan tingkat kelas libur (Semua Kelas / Kelas 1-6) serta tombol switch tampilan Kalender / Daftar.
+- Perbaikan: Fix deteksi hari libur pada Absensi Web & EduPass Guru (auto-create kolom tingkat_libur + perbandingan DATE(...) yang akurat) sehingga tanggal libur langsung mengunci absensi dan menampilkan keterangan liburnya.
 
 === Catatan Rilis v2.14.75 ===
 - Fitur Baru EduPass Guru v1.3.0 & Backend (/api/guru-app/*):
@@ -14,6 +18,3 @@ v2.14.75
 
 === Catatan Rilis v2.14.72 ===
 - Fitur Baru: Backend API khusus aplikasi Android native "EduPass Guru" (/api/guru-app/*) yang dikhususkan hanya untuk Guru Kelas / Wali Kelas, mencakup Profil Guru (read-only), Absensi Siswa Kelas Binaan, Catatan Pelanggaran Siswa Kelas Binaan, SKUMPTK pribadi, Absen Ekstrakurikuler siswa kelasnya (read-only), Program Bantuan siswa kelasnya (read-only), dan Quick Link.
-
-=== Catatan Rilis v2.14.71 ===
-- Fitur Baru: Penandaan Pelanggaran & Blacklist ("TIDAK DIAJUKAN LAGI") pada Daftar Penerima Bantuan. Sistem otomatis mendeteksi riwayat Pelanggaran Siswa dan Surat Panggilan Orang Tua (muncul badge merah/oranye klik-able di bawah nama siswa), dilengkapi filter disiplin, modal riwayat pelanggaran lengkap, serta tombol tandai/cabut "Tidak Diajukan Lagi" lintas tahun & lintas program bantuan.
