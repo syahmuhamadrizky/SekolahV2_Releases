@@ -1,4 +1,11 @@
-v2.14.78
+v2.14.79
+
+=== Catatan Rilis v2.14.79 ===
+- Penyempurnaan Konsistensi Referensi Dapodik 100% pada Profil Guru & Pengajuan Perubahan (Backend, Web Admin, Portal Web Guru, & EduPass Guru v1.5.1):
+  - Semua kolom referensi Dapodik di Profil Guru (Status Perkawinan, Pekerjaan Suami/Istri, Nama Bank, Pangkat/Golongan Terakhir, Agama, Status Kepegawaian, Jenis PTK) kini di-JOIN dan selalu tampil sebagai Teks/String Referensi resmi Dapodik (tidak lagi tampil angka ID mentah).
+  - Endpoint baru /api/guru-app/referensi menyediakan daftar referensi resmi Dapodik (Status Perkawinan, Pekerjaan, Bank, Jenjang Pendidikan, Bidang Studi, Pangkat/Golongan).
+  - Form Pengajuan Perubahan di EduPass Guru v1.5.1 (dengan Picker Pencarian + DatePicker Tanggal SK/TMT KGB) dan Portal Web Guru kini menggunakan Dropdown Pilihan Referensi Dapodik dan menyimpan ID referensi asli agar 100% konsisten dengan Dapodik.
+  - Tabel perbandingan di Panel Validasi Perubahan Guru (Web Admin) otomatis menerjemahkan ID referensi menjadi Nama String yang mudah dibaca admin.
 
 === Catatan Rilis v2.14.78 ===
 - Fitur Baru: Pengajuan Perubahan Data Profil Guru & PTK dengan Validasi Wajib Admin (Web Admin, Portal Web Guru, & EduPass Guru v1.5.0):
@@ -19,7 +26,3 @@ v2.14.78
 - Fitur Baru EduPass Guru v1.3.0 & Backend (/api/guru-app/*):
   - Profil Guru dipecah menjadi 6 Tab (Biodata, Alamat & Kontak, Kepegawaian, Pendidikan, Rekening, Gaji Berkala) bersifat Read-Only, namun guru dapat mengganti/upload Foto Profil sendiri (/api/guru-app/profile/photo).
   - Menu Konfirmasi Data Ijazah (/api/guru-app/konfirmasi-ijazah) tampil khusus untuk Wali Kelas Tingkat Akhir untuk memantau status konfirmasi, TTD orang tua, dan status residu siswa di kelas binaannya.
-
-=== Catatan Rilis v2.14.74 ===
-- Fitur Baru: Pilihan Tingkat Kelas Libur (Semua Kelas atau kelas tertentu, misal Kelas 1-5 saat Kelas 6 Ujian) pada Kalender Akademik, terintegrasi otomatis ke Absensi Web & EduPass Guru (kelas yang libur terkunci dengan keterangan judul & deskripsi libur, kelas lain tetap normal).
-- Perbaikan EduPass Guru v1.2.0: Format tanggal DD-MM-YYYY di seluruh menu, DatePicker kalender langsung pada Absensi, filter Absen Ekskul memakai Nama Ekskul asli (bukan materi/nama sesi), serta Program Bantuan khusus siswa aktif kelas pada tahun berjalan (tanpa chip/label Tidak Diajukan).
