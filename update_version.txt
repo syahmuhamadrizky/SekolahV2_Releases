@@ -1,4 +1,10 @@
-v2.14.77
+v2.14.78
+
+=== Catatan Rilis v2.14.78 ===
+- Fitur Baru: Pengajuan Perubahan Data Profil Guru & PTK dengan Validasi Wajib Admin (Web Admin, Portal Web Guru, & EduPass Guru v1.5.0):
+  - Biodata & Kepegawaian tetap dikunci (Read-Only) karena memerlukan proses Verval PTK / Dinas Pendidikan.
+  - Guru dapat mengajukan perubahan untuk 5 kategori data: Alamat & Kontak, Keluarga (Pasangan), Pendidikan (Tambah Riwayat), Rekening & Pajak (3 Rekening + NPWP), dan Gaji Berkala / KGB (Tambah Riwayat) langsung dari EduPass Guru v1.5.0 (kini 7 Tab) maupun tombol "Ajukan Ubah Data" di Portal Web Guru.
+  - Tab baru "Validasi Perubahan Guru" (dengan badge jumlah menunggu) di menu Pegawai & GTK Admin untuk membandingkan Data Dapodik saat ini vs Usulan Guru secara berdampingan, lengkap dengan tombol "Setujui & Terapkan" (otomatis memperbarui database), "Tolak" + catatan alasan yang langsung tampil di HP/Portal Guru, serta izin RBAC staff:approve.
 
 === Catatan Rilis v2.14.77 ===
 - Penyempurnaan EduPass Guru v1.4.0 & Backend (/api/guru-app/*):
@@ -17,6 +23,3 @@ v2.14.77
 === Catatan Rilis v2.14.74 ===
 - Fitur Baru: Pilihan Tingkat Kelas Libur (Semua Kelas atau kelas tertentu, misal Kelas 1-5 saat Kelas 6 Ujian) pada Kalender Akademik, terintegrasi otomatis ke Absensi Web & EduPass Guru (kelas yang libur terkunci dengan keterangan judul & deskripsi libur, kelas lain tetap normal).
 - Perbaikan EduPass Guru v1.2.0: Format tanggal DD-MM-YYYY di seluruh menu, DatePicker kalender langsung pada Absensi, filter Absen Ekskul memakai Nama Ekskul asli (bukan materi/nama sesi), serta Program Bantuan khusus siswa aktif kelas pada tahun berjalan (tanpa chip/label Tidak Diajukan).
-
-=== Catatan Rilis v2.14.73 ===
-- Perbaikan EduPass Guru Backend (/api/guru-app/*): Pemilihan rombel binaan Guru Kelas kini memprioritaskan rombel kelas reguler dengan jumlah siswa aktif terbanyak & semester terbaru (plus fallback nama rombel) agar seluruh siswa kelas langsung tampil di Absensi & Absen Ekskul, dukungan semua format JSON data_absen_siswa ekskul, serta endpoint baru /api/guru-app/pelanggaran-options untuk dropdown Kategori & Jenis Pelanggaran otomatis dari web sekolah.
