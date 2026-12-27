@@ -1,4 +1,9 @@
-v2.14.76
+v2.14.77
+
+=== Catatan Rilis v2.14.77 ===
+- Penyempurnaan EduPass Guru v1.4.0 & Backend (/api/guru-app/*):
+  - Tab Rekening pada Profil Guru kini menampilkan lengkap seluruh 3 rekening pegawai (1. Rekening Gaji Dapodik, 2. Rekening Sertifikasi, 3. Rekening Insentif).
+  - Form Catat Pelanggaran Tata Tertib Siswa pada EduPass Guru kini selengkap versi web: Tanggal Mulai & Tanggal Selesai Absen (DatePicker DD-MM-YYYY), Tempat Kejadian, Kategori & Jenis/Butir Pelanggaran dari web sekolah, panel khusus Jumlah Hari Ketidakhadiran Alfa/Bolos dengan kalkulasi poin otomatis (5 poin/hari) & kronologi otomatis.
 
 === Catatan Rilis v2.14.76 ===
 - Fitur Baru: Tampilan Kalender Bulanan Interaktif (Senin-Minggu) pada menu Kalender Akademik & Hari Libur. Admin dapat langsung klik tanggal untuk menambah/edit agenda, atau mengaktifkan Mode Pilih Banyak Tanggal (berurutan maupun terpencar sekaligus) lengkap dengan pilihan tingkat kelas libur (Semua Kelas / Kelas 1-6) serta tombol switch tampilan Kalender / Daftar.
@@ -15,6 +20,3 @@ v2.14.76
 
 === Catatan Rilis v2.14.73 ===
 - Perbaikan EduPass Guru Backend (/api/guru-app/*): Pemilihan rombel binaan Guru Kelas kini memprioritaskan rombel kelas reguler dengan jumlah siswa aktif terbanyak & semester terbaru (plus fallback nama rombel) agar seluruh siswa kelas langsung tampil di Absensi & Absen Ekskul, dukungan semua format JSON data_absen_siswa ekskul, serta endpoint baru /api/guru-app/pelanggaran-options untuk dropdown Kategori & Jenis Pelanggaran otomatis dari web sekolah.
-
-=== Catatan Rilis v2.14.72 ===
-- Fitur Baru: Backend API khusus aplikasi Android native "EduPass Guru" (/api/guru-app/*) yang dikhususkan hanya untuk Guru Kelas / Wali Kelas, mencakup Profil Guru (read-only), Absensi Siswa Kelas Binaan, Catatan Pelanggaran Siswa Kelas Binaan, SKUMPTK pribadi, Absen Ekstrakurikuler siswa kelasnya (read-only), Program Bantuan siswa kelasnya (read-only), dan Quick Link.
